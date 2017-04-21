@@ -8,7 +8,7 @@ Many objects in the game will create a reference to itself in `Globals`. These o
 `Globals.active_actor`: Will return a reference to the current Actor node.  
 
 [[Game|code-Globals-Game]]  
-[[Board|code-Globals-Board]]
+[[Board|code-Globals-Board]]  
 [[ActionSensor|code-Globals-ActionSensor]]  
 [[ActionController|code-Globals-ActionController]]  
 [[InitManager|code-Globals-InitManager]]  
