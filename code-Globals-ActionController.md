@@ -6,10 +6,10 @@ The game's means of processing Actions.
 **action_changed**()
 **#PUBLIC METHODS#**
 
-`Void` set_target( *who* )  
-`Void` set_threats()  
-`Void` confirm_dash()  
-`Void` confirm_attack()  
+`Void` **set_target**( *who* )  
+`Void` **set_threats**()  
+`Void` **confirm_dash**()  
+`Void` **confirm_attack**()  
 
 
 
