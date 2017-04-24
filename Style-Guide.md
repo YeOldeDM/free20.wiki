@@ -17,5 +17,5 @@ Try to use `who`, `what`, `from`, `to` where possible.
 **from_name** : `String` name of an `Object`  
 **cell**,**square** : Vector2 position on a Board `TileMap`  
 **data** : `Dictionary` of generic Data  
-**list** : `Array` of generic Data
+**list** : `Array` of generic Data  
 **step** : The act of an Actor moving from its current cell into an adjacent cell  
