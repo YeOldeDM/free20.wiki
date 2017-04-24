@@ -7,7 +7,7 @@ Naming
 **Constants** are in `SCREAM_CASE`  
 **Scene/Script names** are in `CamelCase`  
 **MAJOR/Instanced Nodes** are in `CamelCase`  
-**MINOR Nodes** are in `lowercase`
+**MINOR Nodes** are in `lowercase`  
 **Methods & members** are in `snake_case`  
 **when in doubt** use `snake_case`  
 
