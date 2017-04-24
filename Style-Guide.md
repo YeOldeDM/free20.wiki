@@ -6,6 +6,7 @@ Naming
 *Vars & Names*  
 **Constants** are in `SCREAM_CASE`  
 **Scene/Script names** are in `CamelCase`  
+**Singletons** are in `CamelCase`
 **MAJOR/Instanced Nodes** are in `CamelCase`  
 **MINOR Nodes** are in `lowercase`  
 **Methods & members** are in `snake_case`  
