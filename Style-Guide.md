@@ -1,7 +1,7 @@
 FREE20 STYLE GUIDE
 ======
 
-Naming
+Scripting
 ----
 *Vars & Names*  
 **Constants** are in `SCREAM_CASE`  
