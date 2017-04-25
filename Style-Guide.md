@@ -36,6 +36,9 @@ Use nested-stack style for large arrays/dicts.
             },
         };
 
+Leave a comma at the end of the last element in a list so elements can be manipulated easily later.  
+Only use one-line arrays/dicts if they have very few short-name elements.  `var tinylist = [ "beep", "boop" ]`
+
 *Vars & Names*  
 **Constants** are in `SCREAM_CASE`  
 **Scene/Script names** are in `CamelCase`  
