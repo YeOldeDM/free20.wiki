@@ -3,6 +3,39 @@ FREE20 STYLE GUIDE
 
 Scripting
 ----
+*Strings*  
+Use `"double-quotes"` for all String primitives, unless the string itself is `'"in quotes"'`.  
+
+*Methods*  
+Method names are `snake_case`, and should have standard descriptive name; utilize `get_`, `set_`, `can_`, `is_` when relevant.  
+Signal callback methods should follow a rough `_on_[emittername]_[signalname]( args ):`
+
+*Arrays/Dictionaries*  
+Use nested-stack style for large arrays/dicts.  
+
+    var nest = [
+            [
+            "birds",
+            "eggs",
+            ],
+            [
+            "names",
+            "values",
+            ],
+        ];
+    var nestdict = {
+        "birds": {
+            "chirpy": 0,
+            "chappy": 0,
+            "moe": 0,
+            },
+        "eggs": {
+            "blue": 0,
+            "white": 0,
+            "speckled": 0,
+            },
+        };
+
 *Vars & Names*  
 **Constants** are in `SCREAM_CASE`  
 **Scene/Script names** are in `CamelCase`  
