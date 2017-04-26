@@ -50,6 +50,7 @@ Only use one-line arrays/dicts if they have very few short-name elements.  `var 
 
 *Common Args & Terms*  
 Try to use `who`, `what`, `from`, `to` where possible.  
+**what** : a generic value, usually `int` or `float`  
 **who**,**from** : reference to an Actor `Object`  
 **from_name** : `String` name of an `Object`  
 **cell**,**square** : `Vector2` position on a Board `TileMap`  
