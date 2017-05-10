@@ -3,6 +3,13 @@ FREE20 STYLE GUIDE
 
 Scripting
 ----
+*Spacing*  
+All indents are tabs. No space indentation.  
+Anything encased in brackets should have a space of padding between opening and closing brackets:  
+`get_node( "This Node" ).set_pos( pos )`  
+Put spaces between all operators: `var A = B + ( C / R )`  
+Except when concatonating strings and string vars:  `var name = "Mr. " +lastname+ " Jr."`  
+
 *Strings*  
 Use `"double-quotes"` for all String primitives, unless the string itself is `'"in quotes"'`.  
 
