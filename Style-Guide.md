@@ -13,6 +13,9 @@ Except when concatonating strings and string vars:  `var name = "Mr. " +lastname
 *Strings*  
 Use `"double-quotes"` for all String primitives, unless the string itself is `'"in quotes"'`.  
 
+*Members*  
+Utilize `self.` when refering to global members. This sets them apart from members in the local scope, and ensures that any setget written for that member is called.  
+
 *Methods*  
 Method names are `snake_case`, and should have standard descriptive name; utilize `get_`, `set_`, `can_`, `is_` when relevant.  
 Signal callback methods should follow a rough `_on_[emittername]_[signalname]( args ):`
