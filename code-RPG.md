@@ -69,11 +69,3 @@ A singleton which provides methods for RPG-related functions, such as rolling di
 
 `String` **get_roll_as_string**( data )  
 
-
-
-Edit Message
-
-Write a small message here explaining this change. (Optional)
-Save Page
-Contact GitHub API Training Shop Blog About
-© 2017 GitHub, Inc. Terms Privacy Security Status Help
