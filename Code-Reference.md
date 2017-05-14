@@ -1,5 +1,8 @@
 Some documentation on the game's code.  
 
+RPG
+=========
+The [[RPG|code-RPG]] singleton provides all methods for global RPG-centric things.  
 
 GLOBALS
 =========
